@@ -1,0 +1,15 @@
+
+> issue-labeler@1.0.0 test
+> vite build --logLevel error && playwright test
+
+
+Running 6 tests using 1 worker
+
+  ok 1 tests\classify.spec.js:14:1 › показывает форму и выводит результат после отправки с клавиатуры (719ms)
+  ok 2 tests\classify.spec.js:37:1 › пустой заголовок и пробелы вызывают ошибку без запроса (518ms)
+  ok 3 tests\classify.spec.js:55:1 › загрузка блокирует повторную отправку кликом и Enter (477ms)
+  ok 4 tests\classify.spec.js:84:1 › пустой ответ виден, введённые данные сохранены (414ms)
+  ok 5 tests\classify.spec.js:93:1 › после ошибки можно повторить проверку с теми же данными (424ms)
+  ok 6 tests\classify.spec.js:115:1 › форма помещается по ширине на телефоне (336ms)
+
+  6 passed (5.3s)
