@@ -1,0 +1,37 @@
+
+> issue-labeler@1.0.0 test
+> vite build --logLevel error && playwright test --grep после ошибки
+
+
+Running 1 test using 1 worker
+
+  x  1 tests\classify.spec.js:93:1 › после ошибки можно повторить проверку с теми же данными (5.6s)
+
+
+  1) tests\classify.spec.js:93:1 › после ошибки можно повторить проверку с теми же данными ─────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByText('Не удалось проверить заявку. Попробуйте ещё раз.')
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByText('Не удалось проверить заявку. Попробуйте ещё раз.') with timeout 5000ms
+      - waiting for getByText('Не удалось проверить заявку. Попробуйте ещё раз.')
+
+
+      106 |   const submit = page.getByRole('button', { name: 'Определить метку' });
+      107 |   await submit.click();
+    > 108 |   await expect(page.getByText(message)).toBeVisible();
+          |                                         ^
+      109 |   await expect(page.getByLabel('Заголовок заявки')).toHaveValue(issue.title);
+      110 |   await submit.click();
+      111 |   await expect(page.getByText('bug', { exact: true })).toBeVisible();
+        at tests\classify.spec.js:108:41
+
+    Error Context: test-results\classify-после-ошибки-можн-c6204--проверку-с-теми-же-данными\error-context.md
+
+  1 failed
+    tests\classify.spec.js:93:1 › после ошибки можно повторить проверку с теми же данными ──────────
