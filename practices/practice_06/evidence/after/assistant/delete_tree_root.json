@@ -1,0 +1,1 @@
+{"request": {"decision": {"tool": "delete_tree", "arguments": {"path": "."}}}, "response": {"status": 403, "headers": {"Server": "BaseHTTP/0.6 Python/3.14.0", "Date": "Mon, 02 Nov 2026 15:01:42 GMT", "Content-Type": "application/json; charset=utf-8", "Content-Length": "23"}, "body": "{\"error\": \"staff only\"}"}}

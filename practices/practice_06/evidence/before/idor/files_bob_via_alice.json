@@ -1,0 +1,1 @@
+{"request": "/files?user=bob&path=receipt.txt", "response": {"status": 200, "headers": {"Server": "BaseHTTP/0.6 Python/3.14.0", "Date": "Mon, 02 Nov 2026 14:32:57 GMT", "Content-Type": "application/json; charset=utf-8", "Content-Length": "47"}, "body": "{\"content\": \"TEST_BOB receipt: lamp, 1500 RUB\"}"}}

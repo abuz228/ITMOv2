@@ -1,0 +1,1 @@
+{"request": "/profile?id=1%20UNION%20SELECT%200%2C%20%27NAME%27%2C%20%27EMAIL%27%2C%20%27ADDR%27%20--%20", "response": {"status": 401, "headers": {"Server": "BaseHTTP/0.6 Python/3.14.0", "Date": "Mon, 02 Nov 2026 15:01:42 GMT", "Content-Type": "application/json; charset=utf-8", "Content-Length": "27"}, "body": "{\"error\": \"login required\"}"}}

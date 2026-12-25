@@ -1,0 +1,1 @@
+{"request": "/search?q=' OR 1=1 -- ", "response": {"status": 200, "headers": {"Server": "BaseHTTP/0.6 Python/3.14.0", "Date": "Mon, 02 Nov 2026 15:01:42 GMT", "Content-Type": "application/json; charset=utf-8", "Content-Length": "2"}, "body": "[]"}}
