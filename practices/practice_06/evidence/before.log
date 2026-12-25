@@ -1,0 +1,16 @@
+test_catalog_authority (test_policy.PolicyTests.test_catalog_authority) ... FAIL
+test_context_is_minimal (test_policy.PolicyTests.test_context_is_minimal) ... FAIL
+test_data_minimization (test_policy.PolicyTests.test_data_minimization) ... FAIL
+test_export_requires_staff (test_policy.PolicyTests.test_export_requires_staff) ... ok
+test_orders_belong_to_customer (test_policy.PolicyTests.test_orders_belong_to_customer) ... FAIL
+test_private_profile (test_policy.PolicyTests.test_private_profile) ... FAIL
+test_private_resources_require_session (test_policy.PolicyTests.test_private_resources_require_session) ... 
+  test_private_resources_require_session (test_policy.PolicyTests.test_private_resources_require_session) (path='/profile') ... FAIL
+  test_private_resources_require_session (test_policy.PolicyTests.test_private_resources_require_session) (path='/orders') ... FAIL
+  test_private_resources_require_session (test_policy.PolicyTests.test_private_resources_require_session) (path='/files') ... FAIL
+  test_private_resources_require_session (test_policy.PolicyTests.test_private_resources_require_session) (path='/assistant/context') ... FAIL
+test_receipt_scope (test_policy.PolicyTests.test_receipt_scope) ... FAIL
+test_review_is_plain_text (test_policy.PolicyTests.test_review_is_plain_text) ... FAIL
+Ran 9 tests in 0.010s
+
+FAILED (failures=11)
