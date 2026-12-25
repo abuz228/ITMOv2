@@ -1,0 +1,6 @@
+41aae0a Clarify branch creation in Windows environment
+3d3df46 Document demo, comparison with OpenSpec and reflection
+dbbc2c2 Implement 90 minute visit plus 30 minute preparation and verify UI
+332b430 Verify preparation boundaries before changing service
+ee1b11c Spec Kit: agree UI and logic, plan and tasks before implementation
+da0f73d Baseline before preparation interval
